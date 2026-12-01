@@ -14,7 +14,6 @@
     "build:prod": "cross-env NODE_OPTIONS=\"--require=./env.config.cjs --openssl-legacy-provider\" vue-cli-service build",
     "build:stage": "cross-env NODE_OPTIONS=\"--require=./env.config.cjs --openssl-legacy-provider\" vue-cli-service build --mode staging",
     "preview": "node build/index.js --preview",
-    "publish:stage": "cross-env REMOTE_TARGET=unpkg pnpm run build && hel-publish-stage",
     "svgo": "svgo -f src/icons/svg --config=src/icons/svgo.config.js",
     "lint": "eslint --ext .js,.vue src",
     "test:unit": "cross-env NODE_OPTIONS=\"--require=./env.config.cjs --openssl-legacy-provider\" vue-cli-service test:unit",
