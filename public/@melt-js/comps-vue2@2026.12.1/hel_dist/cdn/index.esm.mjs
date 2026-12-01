@@ -1,0 +1,1 @@
+import{exposeLib as o}from"hel-lib-proxy";const e="comps-vue2";var r=o(e),a=r.App,l=r.HelloWorld,s=r.Butterflies3d,t=r.CatFace,v=r.BirdSvg,p=r.FrogExpressions,i=r.WhaleFollow;export{a as App,v as BirdSvg,s as Butterflies3d,t as CatFace,p as FrogExpressions,l as HelloWorld,i as WhaleFollow,r as default,r as dtlib};
