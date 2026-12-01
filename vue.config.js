@@ -66,6 +66,11 @@ module.exports = {
     }
   },
   chainWebpack(config) {
+    // libs-core 的 UMD 前缀由 env 决定，换版本只改 .env
+    config.plugin('html').tap(args => {
+      args[0].libsCoreBase = process.env.LIBS_CORE_BASE || '/@melt-js/libs-core@2026.12.1/'
+      return args
+    })
     // 生产构建统一去掉注释（含 /*! ... */ 版权 banner 与 @license）
     config.optimization.minimizer('terser').tap(args => {
       const terser = args[0]
