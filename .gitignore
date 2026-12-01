@@ -14,3 +14,7 @@ tests/**/coverage/
 *.ntvs*
 *.njsproj
 *.sln
+
+# public 里的 libs-core 包自带 dist/ 目录，它是产物本体，必须入库
+!public/@melt-js/*/dist/
+!public/@melt-js/*/dist/**
